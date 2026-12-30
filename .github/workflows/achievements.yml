@@ -18,17 +18,48 @@ jobs:
       contents: write
 
     steps:
-      - name: Generate Achievements Metrics
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.plugin.achievements.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: s3bu7i
-          template: classic
-          base: ""
-          config_timezone: Asia/Baku
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_achievements_threshold: C
-          plugin_achievements_secrets: yes
-          plugin_achievements_limit: 0
+      - name: Generate Achievements Metrics (official image + Projects V2 patch)
+        env:
+          INPUT_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          INPUT_COMMITTER_TOKEN: ${{ github.token }}
+          INPUT_FILENAME: metrics.plugin.achievements.svg
+          INPUT_USER: s3bu7i
+          INPUT_TEMPLATE: classic
+          INPUT_BASE: ""
+          INPUT_CONFIG_TIMEZONE: Asia/Baku
+          INPUT_PLUGIN_ACHIEVEMENTS: "yes"
+          INPUT_PLUGIN_ACHIEVEMENTS_DISPLAY: compact
+          INPUT_PLUGIN_ACHIEVEMENTS_THRESHOLD: C
+          INPUT_PLUGIN_ACHIEVEMENTS_SECRETS: "yes"
+          INPUT_PLUGIN_ACHIEVEMENTS_LIMIT: "0"
+          TZ: Asia/Baku
+        run: |
+          set -euo pipefail
+          trap 'rm -f /tmp/metrics.env' EXIT
+
+          IMAGE=ghcr.io/lowlighter/metrics:v3.34-beta
+          docker pull "$IMAGE"
+
+          # Patch deprecated Projects (classic) query -> Projects V2
+          sudo mkdir -p /metrics_renders
+          mkdir -p /tmp/metrics-patch
+          CID=$(docker create "$IMAGE")
+          docker cp "$CID:/metrics/source/plugins/achievements/queries/achievements.graphql" /tmp/metrics-patch/achievements.graphql
+          docker cp "$CID:/metrics/source/plugins/achievements/list/users.mjs" /tmp/metrics-patch/users.mjs
+          docker rm "$CID"
+
+          sed -i 's/projects(first: 1, orderBy: {field: CREATED_AT, direction: ASC})/projectsV2(first: 1, orderBy: {field: CREATED_AT, direction: ASC})/' /tmp/metrics-patch/achievements.graphql
+          sed -i 's/user\.projects\b/user.projectsV2/g' /tmp/metrics-patch/users.mjs
+
+          grep -q 'projectsV2(' /tmp/metrics-patch/achievements.graphql
+          grep -q 'user\.projectsV2' /tmp/metrics-patch/users.mjs
+
+          env | grep -E '^(INPUT_|GITHUB|ACTIONS|CI|TZ)' > /tmp/metrics.env
+
+          docker run --init --rm \
+            --volume "$GITHUB_EVENT_PATH:$GITHUB_EVENT_PATH" \
+            --volume /metrics_renders:/renders \
+            --volume /tmp/metrics-patch/achievements.graphql:/metrics/source/plugins/achievements/queries/achievements.graphql:ro \
+            --volume /tmp/metrics-patch/users.mjs:/metrics/source/plugins/achievements/list/users.mjs:ro \
+            --env-file /tmp/metrics.env \
+            "$IMAGE"
