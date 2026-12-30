@@ -13,7 +13,7 @@
 
 </p>
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=s3bu7i.s3bu7i&"  />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=s3bu7i.s3bu7i&amp;left_color=%23161b22&amp;right_color=%231f6feb&amp;left_text=%2F%2F%20PROFILE%20VIEWS" alt="Profile Views" height="22" />
 </div><br>
 <div align="left">
 <img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/assets/headers/about.svg" alt="About Me" width="100%" />
