@@ -1,0 +1,56 @@
+name: Update Doodle Visitor Badge
+
+on:
+  schedule:
+    - cron: "0 */4 * * *" # Every 4 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-badge:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Sync count from laobi.icu into doodle SVG
+        run: |
+          python3 - <<'EOF'
+          import re
+          import urllib.request
+          from pathlib import Path
+
+          url = "https://visitor-badge.laobi.icu/badge?page_id=s3bu7i.s3bu7i&left_color=%23161b22&right_color=%231f6feb&left_text=views"
+          req = urllib.request.Request(url, headers={"User-Agent": "s3bu7i-visitor-sync/1.0"})
+          raw = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", errors="replace")
+          m = re.search(r">(\d+)<", raw)
+          if not m:
+              raise SystemExit("Could not parse visitor count from laobi.icu")
+          count = m.group(1)
+
+          svg_path = Path("assets/visitors-doodle.svg")
+          svg = svg_path.read_text(encoding="utf-8")
+          updated, n = re.subn(r'(<text id="visitor-count"[^>]*>)\d+(</text>)', rf"\g<1>{count}\g<2>", svg)
+          if n != 1:
+              raise SystemExit("Could not locate #visitor-count element in SVG")
+
+          if updated != svg:
+              svg_path.write_text(updated, encoding="utf-8")
+              print(f"Updated doodle visitor count to {count}")
+          else:
+              print(f"Count unchanged ({count})")
+          EOF
+
+      - name: Commit if changed
+        run: |
+          if [ -z "$(git status --porcelain assets/visitors-doodle.svg)" ]; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/visitors-doodle.svg
+          git commit -m "chore: update doodle visitor badge count [skip ci]"
+          git push
