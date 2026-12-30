@@ -140,3 +140,7 @@ I love code <img src="cat-typing.gif" align="center">  and unicorns <img src="un
 
 
 <img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/metrics.plugin.isocalendar.fullyear.svg" alt="Isometric commit calendar" width="620" />
+</div>
