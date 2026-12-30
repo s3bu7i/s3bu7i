@@ -13,7 +13,7 @@
 
 </p>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/assets/visitors-doodle.svg" alt="Visitors" height="34" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=s3bu7i.s3bu7i&amp;left_color=%2322344d&amp;right_color=%235c91c7&amp;left_text=visitors" alt="Visitors" height="22" />
 </div><br>
 <div align="left">
 <img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/assets/headers/about.svg" alt="About Me" width="100%" />
