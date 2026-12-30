@@ -27,6 +27,9 @@ jobs:
           INPUT_TEMPLATE: classic
           INPUT_BASE: ""
           INPUT_CONFIG_TIMEZONE: Asia/Baku
+          INPUT_OUTPUT_ACTION: commit
+          INPUT_USE_MOCKED_DATA: "no"
+          INPUT_DRYRUN: "no"
           INPUT_PLUGIN_ACHIEVEMENTS: "yes"
           INPUT_PLUGIN_ACHIEVEMENTS_DISPLAY: compact
           INPUT_PLUGIN_ACHIEVEMENTS_THRESHOLD: C
@@ -40,10 +43,11 @@ jobs:
           IMAGE=ghcr.io/lowlighter/metrics:v3.34-beta
           docker pull "$IMAGE"
 
-          # Patch deprecated Projects (classic) query -> Projects V2
+          # Extract files from official image and patch deprecated Projects (classic) -> Projects V2
           sudo mkdir -p /metrics_renders
           mkdir -p /tmp/metrics-patch
           CID=$(docker create "$IMAGE")
+          docker cp "$CID:/metrics/action.yml" /tmp/metrics-patch/action.yml
           docker cp "$CID:/metrics/source/plugins/achievements/queries/achievements.graphql" /tmp/metrics-patch/achievements.graphql
           docker cp "$CID:/metrics/source/plugins/achievements/list/users.mjs" /tmp/metrics-patch/users.mjs
           docker rm "$CID"
@@ -54,7 +58,17 @@ jobs:
           grep -q 'projectsV2(' /tmp/metrics-patch/achievements.graphql
           grep -q 'user\.projectsV2' /tmp/metrics-patch/users.mjs
 
+          # Build env file matching official action.yml (<default-value> for unset inputs)
           env | grep -E '^(INPUT_|GITHUB|ACTIONS|CI|TZ)' > /tmp/metrics.env
+          node -e '
+            const fs = require("fs");
+            const y = fs.readFileSync("/tmp/metrics-patch/action.yml", "utf8").split(/\nruns:/)[0];
+            const inputs = y.split(/\ninputs:\n/)[1] || "";
+            for (const m of inputs.matchAll(/^  ([a-z0-9_]+):/gm)) {
+              const k = "INPUT_" + m[1].toUpperCase();
+              if (!(k in process.env)) console.log(k + "=%3Cdefault-value%3E");
+            }
+          ' >> /tmp/metrics.env
 
           docker run --init --rm \
             --volume "$GITHUB_EVENT_PATH:$GITHUB_EVENT_PATH" \
