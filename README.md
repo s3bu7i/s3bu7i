@@ -1,17 +1,17 @@
 <div align="center">
   <img height="400" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"  />
 </div>
-<div align="center">
-  <a target="_blank" href="https://www.linkedin.com/in/sabuhi-gasimzada/">
-    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjMDA3NmIyIiBkPSJNMTE2IDNIMTJhOC45MSA4LjkxIDAgMDAtOSA4Ljh2MTA0LjQyYTguOTEgOC45MSAwIDAwOSA4Ljc4aDEwNGE4LjkzIDguOTMgMCAwMDktOC44MVYxMS43N0E4LjkzIDguOTMgMCAwMDExNiAzeiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0yMS4wNiA0OC43M2gxOC4xMVYxMDdIMjEuMDZ6bTkuMDYtMjlhMTAuNSAxMC41IDAgMTEtMTAuNSAxMC40OSAxMC41IDEwLjUgMCAwMTEwLjUtMTAuNDlNNTAuNTMgNDguNzNoMTcuMzZ2OGguMjRjMi40Mi00LjU4IDguMzItOS40MSAxNy4xMy05LjQxQzEwMy42IDQ3LjI4IDEwNyA1OS4zNSAxMDcgNzV2MzJIODguODlWNzguNjVjMC02Ljc1LS4xMi0xNS40NC05LjQxLTE1LjQ0cy0xMC44NyA3LjM2LTEwLjg3IDE1VjEwN0g1MC41M3oiLz48L3N2Zz4%3D" alt="LinkedIn" height="26" />
-  </a>
-  <a target="_blank" href="https://github.com/s3bu7i">
-    <img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=f0f6fc" alt="GitHub" height="26" />
-  </a>
-  <a target="_blank" href="https://instagram.com/the._.sbh">
-    <img src="https://img.shields.io/badge/Instagram-161b22?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" height="26" />
-  </a>
-</div>
+<p align="center">
+ <div align="center"  class="icons-social" style="margin-left: 15px;">
+        <a style="margin-left: 10px;"  target="_blank" href="https://www.linkedin.com/in/sabuhi-gasimzada/">
+			<img src="https://img.icons8.com/doodle/40/000000/linkedin--v2.png"></a>
+        <a style="margin-left: 10px;" target="_blank" href="https://github.com/s3bu7i">
+		<img src="https://img.icons8.com/doodle/40/000000/github--v1.png"></a>
+        <a style="margin-left: 10px;" target="_blank" href="https://instagram.com/the._.sbh">
+			<img src="https://img.icons8.com/doodle/40/000000/instagram-new--v2.png"></a>
+  </div>
+
+</p>
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=s3bu7i.s3bu7i&amp;left_color=%23161b22&amp;right_color=%231f6feb&amp;left_text=%2F%2F%20PROFILE%20VIEWS" alt="Profile Views" height="22" />
 </div><br>
