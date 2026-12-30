@@ -15,7 +15,9 @@
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=s3bu7i.s3bu7i&"  />
 </div><br>
-<div align="left" ><h2>👩‍💻  About Me</h2>
+<div align="left">
+<img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/assets/headers/about.svg" alt="About Me" width="100%" />
+
 I love code <img src="cat-typing.gif" align="center">  and unicorns <img src="unicorn.gif" align="center"> <img style="width: 65px;"> <img src="badge1.gif" align="center"> <img src="badge4.gif" align="center"> <img src="badge5.gif" align="center">
  <img src="party-furby.gif" align="center">       
 </div>
@@ -23,9 +25,10 @@ I love code <img src="cat-typing.gif" align="center">  and unicorns <img src="un
   
 </div>
 
-# 💻 Tech Stack & Skills:
+<img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/assets/headers/stack.svg" alt="Tech Stack &amp; Skills" width="100%" />
 
-### Languages & Frameworks
+<img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/assets/headers/sub-languages.svg" alt="Languages &amp; Frameworks" width="100%" />
+<br />
 <p>
   <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/Django-161b22?style=flat-square&logo=django&logoColor=44B78B" alt="Django" />
@@ -51,7 +54,8 @@ I love code <img src="cat-typing.gif" align="center">  and unicorns <img src="un
   <img src="https://img.shields.io/badge/Blender-161b22?style=flat-square&logo=blender&logoColor=F5792A" alt="Blender" />
 </p>
 
-### Networking
+<img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/assets/headers/sub-networking.svg" alt="Networking" width="100%" />
+<br />
 <p>
   <img src="https://img.shields.io/badge/Cisco-161b22?style=flat-square&logo=cisco&logoColor=049fd9" alt="Cisco" />
   <img src="https://img.shields.io/badge/TCP%2FIP-161b22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNThhNmZmIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjkiLz48cGF0aCBkPSJNMyAxMmgxOE0xMiAzYTE0IDE0IDAgMCAxIDAgMThNMTIgM2ExNCAxNCAwIDAgMCAwIDE4Ii8%2BPC9zdmc%2B" alt="TCP/IP" />
@@ -73,7 +77,8 @@ I love code <img src="cat-typing.gif" align="center">  and unicorns <img src="un
   <img src="https://img.shields.io/badge/Network%20Security%20Troubleshooting-161b22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjc4MTY2IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDJsOCA0djZjMCA1LTMuNSA5LTggMTAtNC41LTEtOC01LTgtMTBWNmw4LTR6Ii8%2BPC9zdmc%2B" alt="Network Security Troubleshooting" />
 </p>
 
-### Platforms
+<img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/assets/headers/sub-platforms.svg" alt="Platforms" width="100%" />
+<br />
 <p>
   <img src="https://img.shields.io/badge/Windows-161b22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbDpzcGFjZT0icHJlc2VydmUiIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBkPSJNMCAwaDI0Mi43djI0Mi42SDB6bTI2OS4zIDBINTEydjI0Mi42SDI2OS4zek0wIDI2OS4zaDI0Mi43VjUxMkgwem0yNjkuMyAwSDUxMlY1MTJIMjY5LjMiIHN0eWxlPSJmaWxsOiMwMDc4ZDQiLz48L3N2Zz4%3D" alt="Windows" />
   <img src="https://img.shields.io/badge/Red%20Hat-161b22?style=flat-square&logo=redhat&logoColor=EE0000" alt="Red Hat" />
@@ -83,7 +88,8 @@ I love code <img src="cat-typing.gif" align="center">  and unicorns <img src="un
   <img src="https://img.shields.io/badge/Windows%20Terminal-161b22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTZlZGYzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTQgMTdsNi01LTYtNU0xMiAxOWg4Ii8%2BPC9zdmc%2B" alt="Windows Terminal" />
 </p>
 
-### Infrastructure & Systems
+<img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/assets/headers/sub-infra.svg" alt="Infrastructure &amp; Systems" width="100%" />
+<br />
 <p>
   <img src="https://img.shields.io/badge/Zabbix%20Server-161b22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbDpzcGFjZT0icHJlc2VydmUiIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBkPSJNMzg0LjQgNTEySDEyNy42QzU3LjEgNTEyIDAgNDU0LjkgMCAzODQuNFYxMjcuNkMwIDU3LjEgNTcuMSAwIDEyNy42IDBoMjU2LjhDNDU0LjkgMCA1MTIgNTcuMSA1MTIgMTI3LjZ2MjU2LjhjMCA3MC41LTU3LjEgMTI3LjYtMTI3LjYgMTI3LjYiIHN0eWxlPSJmaWxsOiNjYjI0MTUiLz48cGF0aCBkPSJNMTMxLjEgOTguMXYzOS40aDE5MS4yTDEyNi4yIDM3OS4xdjM0LjhoMjU5LjZ2LTM5LjRIMTg1bDE5NS45LTI0MS42Vjk4LjF6IiBzdHlsZT0iZmlsbDojZmZmIi8%2BPC9zdmc%2B" alt="Zabbix Server" />
   <img src="https://img.shields.io/badge/Windows%20Server-161b22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbDpzcGFjZT0icHJlc2VydmUiIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBkPSJNMCAwaDI0Mi43djI0Mi42SDB6bTI2OS4zIDBINTEydjI0Mi42SDI2OS4zek0wIDI2OS4zaDI0Mi43VjUxMkgwem0yNjkuMyAwSDUxMlY1MTJIMjY5LjMiIHN0eWxlPSJmaWxsOiMwMDc4ZDQiLz48L3N2Zz4%3D" alt="Windows Server" />
@@ -94,7 +100,8 @@ I love code <img src="cat-typing.gif" align="center">  and unicorns <img src="un
   <img src="https://img.shields.io/badge/Proxmox-161b22?style=flat-square&logo=proxmox&logoColor=E57000" alt="Proxmox" />
 </p>
 
-### Databases, Cloud, DevOps & Security
+<img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/assets/headers/sub-devops.svg" alt="Databases, Cloud, DevOps &amp; Security" width="100%" />
+<br />
 <p>
   <img src="https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
   <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
@@ -116,7 +123,7 @@ I love code <img src="cat-typing.gif" align="center">  and unicorns <img src="un
   <img src="https://img.shields.io/badge/OWASP%20Top%2010-161b22?style=flat-square&logo=owasp&logoColor=white" alt="OWASP Top 10" />
 </p>
 
-<h2>📊 GitHub Stats:</h2>
+<img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/assets/headers/stats.svg" alt="GitHub Stats" width="100%" />
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=s3bu7i&amp;theme=github_dark" width="355" alt="Top Languages by Repo" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=s3bu7i&amp;theme=github_dark&amp;utcOffset=4" width="355" alt="Productive Time (UTC+4)" />
