@@ -40,9 +40,12 @@ I love code <img src="cat-typing.gif" align="center">  and unicorns <img src="un
   <img src="https://streak-stats.demolab.com?user=s3bu7i&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5" height="150" alt="streak graph" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=s3bu7i&locale=en&hide_title=false&layout=compact&card_width=330&langs_count=5&theme=codeSTACKr&hide_border=false" height="150" alt="languages graph"  />
 </div>
-<div align="center">
-  <img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/metrics.plugin.traffic.svg" alt="Repositories traffic" />
-</div>
+<table align="center">
+<tr>
+<td align="center" valign="middle" width="50%"><img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/metrics.plugin.traffic.svg" alt="Repositories traffic" width="100%" /></td>
+<td align="center" valign="middle" width="50%"><img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/metrics.plugin.achievements.svg" alt="Achievements" width="100%" /></td>
+</tr>
+</table>
 <div align="center">
 	<img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" />
 </div>
