@@ -118,9 +118,12 @@ I love code <img src="cat-typing.gif" align="center">  and unicorns <img src="un
 
 <h2>📊 GitHub Stats:</h2>
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=s3bu7i&amp;theme=github_dark" height="165" alt="Top Languages by Repo" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=s3bu7i&amp;theme=github_dark&amp;utcOffset=4" height="165" alt="Productive Time (UTC+4)" />
-  <img src="https://streak-stats.demolab.com?user=s3bu7i&amp;locale=en&amp;mode=daily&amp;theme=github-dark-blue&amp;hide_border=true&amp;border_radius=5" height="165" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=s3bu7i&amp;theme=github_dark" width="355" alt="Top Languages by Repo" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=s3bu7i&amp;theme=github_dark&amp;utcOffset=4" width="355" alt="Productive Time (UTC+4)" />
+</div>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=s3bu7i&amp;locale=en&amp;mode=daily&amp;theme=github-dark-blue&amp;hide_border=true&amp;border_radius=5" width="395" alt="GitHub Streak" />
+  <img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/metrics.plugin.isocalendar.fullyear.svg" width="315" alt="Isometric commit calendar" />
 </div>
 
 <table align="center">
@@ -140,7 +143,3 @@ I love code <img src="cat-typing.gif" align="center">  and unicorns <img src="un
 
 
 <img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/s3bu7i/s3bu7i/main/metrics.plugin.isocalendar.fullyear.svg" alt="Isometric commit calendar" width="620" />
-</div>
