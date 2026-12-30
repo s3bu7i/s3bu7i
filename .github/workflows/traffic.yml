@@ -1,0 +1,31 @@
+name: Repositories traffic
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # Once a day
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/traffic.yml
+
+jobs:
+  traffic:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Generate Repositories Traffic Metrics
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.plugin.traffic.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: s3bu7i
+          template: classic
+          base: repositories
+          config_timezone: Asia/Baku
+          plugin_traffic: yes
+          # plugin_traffic_skipped: repo-1, s3bu7i/repo-2
