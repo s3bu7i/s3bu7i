@@ -28,5 +28,4 @@ jobs:
           base: repositories
           config_timezone: Asia/Baku
           plugin_traffic: yes
-          debug: yes
           # plugin_traffic_skipped: repo-1, s3bu7i/repo-2
