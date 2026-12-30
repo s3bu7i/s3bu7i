@@ -1,0 +1,31 @@
+name: Isometric commit calendar
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # Once a day
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/isocalendar.yml
+
+jobs:
+  isocalendar:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Generate Isometric Commit Calendar
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.plugin.isocalendar.fullyear.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: s3bu7i
+          template: classic
+          base: ""
+          config_timezone: Asia/Baku
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
